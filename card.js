@@ -26,7 +26,7 @@ parent.innerHTML = `
       <div class="product-details">
         <span class="product-catagory">Summer Season</span>
         <h4><a href="">Summer - Vibe</a></h4>
-        <p>.</p>
+        <p>It’s the season of bright sunshine, and turning everyday moments into a warm, joyful celebration</p>
             <button class="buy-btn">Summer View</button>
           </div>
         </div>
@@ -51,7 +51,7 @@ parent.innerHTML = `
       <div class="product-details">
         <span class="product-catagory">Winter Season</span>
         <h4><a href="">Winter Magic</a></h4>
-        <p>Winter is a beautiful and serene season that wraps nature in a cozy blanket of crisp, chilly winds, bringing families closer together around the comfort of a warm fire.</p>
+        <p>Winter is a beautiful and serene season. it bringing families closer together around the comfort of a warm fire.</p>
             <button class="buy-btn"> Winter Glow</button>
           </div>
         </div>
@@ -65,7 +65,7 @@ parent.innerHTML = `
 
 parent.innerHTML = `
 
- <img id="bg-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOrIHUOAR8qbLnvAI8bjUvCoWUtuqOEIkDODs4ljKRZw&s=10" alt="bg image">
+ <img id="bg-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYgunOA-_XN9Wy10PMsvVd7jmT-dJZ1HWKA1qA2fTqhQ&s=10" alt="bg image">
 
  <div class="product-card">
       <div class="badge">fall</div>
@@ -76,7 +76,7 @@ parent.innerHTML = `
       <div class="product-details">
         <span class="product-catagory">Autumn Season</span>
         <h4><a href="">The Magic of Fall</a></h4>
-        <p> Autumn is a beautiful season of change, known as nature’s transition. The world becomes colorful with vibrant orange and golden leaves. With a crisp, cool breeze, it brings a peaceful and cozy feeling before winter arrives.</p>
+        <p> Autumn is a beautiful season of change. The world becomes colorful with vibrant orange and golden leaves.</p>
             <button class="buy-btn"> Golden Autumn</button>
           </div>
         </div>
@@ -87,7 +87,7 @@ parent.innerHTML = `
 }else if (season === 'spring') {
 
 parent.innerHTML = `
- <img id="bg-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNC0FS0pOK1phNt5uz26j-i7xNtGizDI5ZslV3HOO-OQ&s=10" alt="bg image">
+ <img id="bg-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTakdp6dgteZXsu0TVMWXJ-OfxMEXFDvOVgimY3ea74xA&s=10" alt="bg image">
 
  <div class="product-card">
       <div class="badge">Warm</div>
@@ -98,7 +98,7 @@ parent.innerHTML = `
       <div class="product-details">
         <span class="product-catagory">Autumn Season</span>
         <h4><a href="">The Blooming Season</a></h4>
-        <p> "Spring is a beautiful season. It dressing trees in fresh green leaves and filling fields with colorful blooming flowers. The pleasant breeze and cheerful birds create a joyful atmosphere that brings happiness everywhere.</p>
+        <p> "Spring is a beautiful season. It dressing trees in fresh green leaves with colorful blooming flowers .</p>
             <button class="buy-btn"> Spring Awakening</button>
         </div>
         </div>

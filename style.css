@@ -44,7 +44,8 @@ body {
 
 /* Product Card Base styling */
 .product-card {
-  width: 340px;
+  width: 280px;
+  height: 500px;
   position: relative;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
   background: #ffffff;
